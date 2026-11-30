@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Калькулятор баллов ЕГЭ и ОГЭ по физике и информатике — Кубракова Е. С.</title>
+<meta name="description" content="Бесплатный калькулятор: переведите первичные баллы пробника ЕГЭ или ОГЭ по физике и информатике в тестовый балл или отметку, узнайте разрыв до цели и получите план подготовки.">
+<link rel="canonical" href="https://kubrakovaes.github.io/kalkulyator/"><meta name="robots" content="index,follow">
+<meta property="og:title" content="Калькулятор баллов ЕГЭ и ОГЭ по физике и информатике"><meta property="og:description" content="Бесплатный калькулятор: переведите первичные баллы пробника ЕГЭ или ОГЭ по физике и информатике в тестовый балл или отметку, узнайте разрыв до цели и получите план подготовки."><meta property="og:url" content="https://kubrakovaes.github.io/kalkulyator/"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Кубракова Е. С. — физика и информатика"><meta property="og:image" content="https://kubrakovaes.github.io/assets/img/portrait.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор баллов ЕГЭ и ОГЭ по физике и информатике", "url": "https://kubrakovaes.github.io/kalkulyator/", "description": "Бесплатный калькулятор: переведите первичные баллы пробника ЕГЭ или ОГЭ по физике и информатике в тестовый балл или отметку, узнайте разрыв до цели и получите план подготовки.", "applicationCategory": "EducationalApplication", "operatingSystem": "Любая (браузер)", "inLanguage": "ru", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "dateModified": "2026-11-30", "about": ["ЕГЭ по физике", "ОГЭ по физике", "ЕГЭ по информатике", "ОГЭ по информатике", "Перевод первичных баллов в тестовые"], "author": {"@type": "Person", "name": "Кубракова Екатерина Сергеевна", "honorificSuffix": "кандидат физико-математических наук", "url": "https://kubrakovaes.github.io/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="../assets/metrika.js"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230fa3a3%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 font-family=%22Arial%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3E%CE%A3%3C/text%3E%3C/svg%3E">
+</head>
+<body><noscript><div><img src="https://mc.yandex.ru/watch/114669607" style="position:absolute;left:-9999px" alt=""></div></noscript>
+<header class="top">
+  <div class="wrap">
+    <nav class="crumbs"><a href="../">← Главная</a></nav>
+    <div class="kicker">Физика и информатика · ЕГЭ и ОГЭ</div>
+    <h1>Сколько баллов вы наберёте?</h1>
+    <p>Введите результат пробника. Калькулятор переведёт баллы по шкале 2026 года, покажет, сколько не хватает до цели, и подскажет, где добрать быстрее всего.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="switches">
+  <div class="tabs subjects" role="tablist" aria-label="Предмет">
+    <button role="tab" class="tab subj" data-subj="phys" aria-selected="true">Физика</button>
+    <button role="tab" class="tab subj" data-subj="inf" aria-selected="false">Информатика</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Экзамен">
+    <button role="tab" class="tab" data-exam="ege" aria-selected="true">ЕГЭ · 11 класс</button>
+    <button role="tab" class="tab" data-exam="oge" aria-selected="false">ОГЭ · 9 класс</button>
+  </div>
+  </div>
+
+  <div class="layout">
+    <section class="inputs">
+      <div class="card">
+        <div class="step">1</div>
+        <h2>Результат пробника</h2>
+        <div class="seg" role="radiogroup" aria-label="Способ ввода">
+          <button class="seg-btn" data-mode="sum" aria-pressed="true">Общая сумма</button>
+          <button class="seg-btn" data-mode="tasks" aria-pressed="false">По заданиям</button>
+        </div>
+
+        <div id="sumMode">
+          <label class="lbl" for="sumNum">Первичные баллы</label>
+          <div class="sumrow">
+            <input type="range" id="sumRange" min="0" max="45" value="20" aria-label="Первичные баллы, ползунок">
+            <input type="number" id="sumNum" min="0" max="45" value="20" inputmode="numeric">
+            <span class="of">из <b id="maxLbl">45</b></span>
+          </div>
+          <p class="hint">Если вы введёте баллы по заданиям, калькулятор покажет слабые темы и составит план точнее.</p>
+        </div>
+
+        <div id="tasksMode" hidden>
+          <div class="tasks-head">
+            <span>Отметьте, сколько баллов получено за каждое задание.</span>
+            <span class="row">
+              <button class="btn alt sm" id="fillMax">Всё верно</button>
+              <button class="btn alt sm" id="fillZero">Сбросить</button>
+            </span>
+          </div>
+          <div id="taskBlocks"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="step">2</div>
+        <h2>Цель и сроки</h2>
+        <label class="lbl">Желаемый результат</label>
+        <div class="chips" id="goalChips"></div>
+        <div id="goalCustomWrap" class="custom">
+          <label for="goalCustom">или свой балл:</label>
+          <input type="number" id="goalCustom" min="1" max="100" inputmode="numeric">
+        </div>
+        <label class="lbl" for="weeks">Недель до экзамена</label>
+        <div class="sumrow">
+          <input type="range" id="weeksRange" min="1" max="52" value="26" aria-label="Недель до экзамена, ползунок">
+          <input type="number" id="weeks" min="1" max="52" value="26" inputmode="numeric">
+          <span class="of">нед.</span>
+        </div>
+        <p class="hint" id="weeksHint"></p>
+      </div>
+    </section>
+
+    <aside class="results" aria-live="polite">
+      <div class="card result-main">
+        <div class="res-label" id="resLabel">Прогноз тестового балла</div>
+        <div class="res-big"><span id="resValue">58</span><small id="resUnit">из 100</small></div>
+        <div class="res-status" id="resStatus"></div>
+        <div class="scale" id="scale" aria-hidden="true">
+          <div class="scale-fill" id="scaleFill"></div>
+          <div id="scaleMarks"></div>
+          <div class="scale-you" id="scaleYou"></div>
+        </div>
+        <div class="scale-legend" id="scaleLegend"></div>
+        <p class="marginal" id="marginal"></p>
+      </div>
+
+      <div class="card">
+        <h3>До цели</h3>
+        <div class="gap" id="gap"></div>
+      </div>
+
+      <div class="card" id="blocksCard">
+        <h3>Где теряются баллы</h3>
+        <div id="blocksOut"></div>
+      </div>
+
+      <div class="card">
+        <h3>План подготовки</h3>
+        <ol class="plan" id="plan"></ol>
+      </div>
+
+      <div class="card cta">
+        <h3>Разобрать результат вместе</h3>
+        <p>Пришлите результат Екатерине Кубраковой, репетитору по физике и информатике. Она разберёт ошибки и предложит план занятий.</p>
+        <div class="row">
+          <button class="btn" id="copyBtn">Скопировать результат</button>
+          <a class="btn blue" href="https://t.me/KubrakovaES" target="_blank" rel="noopener">Написать в Telegram</a>
+          <a class="btn blue" href="https://max.ru/u/f9LHodD0cOKXjT28cd-4Ic7kbpN1_F-1NDqRArSVZjF6PoIaOD2EUkCqzCk" target="_blank" rel="noopener">Написать в MAX</a>
+        </div>
+        <div class="toast" id="toast" role="status"></div>
+        <textarea id="copyArea" class="sr" aria-hidden="true" tabindex="-1"></textarea>
+      </div>
+    </aside>
+  </div>
+
+  <section class="card notes">
+    <h2>Откуда цифры</h2>
+    <ul>
+      <li>ЕГЭ по физике: шкала 2026 года, 45 первичных = 100 тестовых. Минимальный балл Рособрнадзора — 36, минимум для поступления в вуз — от 41.</li>
+      <li>ЕГЭ по информатике: шкала 2026 года, 29 первичных = 100 тестовых. Минимальный балл Рособрнадзора — 40, минимум для поступления в вуз — от 46.</li>
+      <li>Вуз может установить порог выше федерального. Шкалу на 2027 год утвердят только после экзамена, поэтому прогноз ориентировочный.</li>
+      <li>ОГЭ: рекомендации Рособрнадзора, письмо от 25.02.2026 № 02-20. Физика: максимум 39, «3» от 10, «4» от 20, «5» от 30, профильный класс от 26. Информатика: максимум 21, «3» от 5, «4» от 11, «5» от 17, профильный класс от 15. Регион может утвердить свою шкалу.</li>
+      <li>Темп подготовки — это ориентир из практики, а не гарантия.</li>
+    </ul>
+    <p class="src">Источники: <a href="https://doc.fipi.ru/oge/normativno-pravovye-dokumenty/02-20_25.02.2026.pdf" target="_blank" rel="noopener">письмо Рособрнадзора по ОГЭ-2026</a> · <a href="https://fipi.ru/ege/demoversii-specifikacii-kodifikatory" target="_blank" rel="noopener">демоверсии и спецификации ФИПИ</a> · <a href="https://shkoloved.ru/ege/fizika/perevod-ballov/" target="_blank" rel="noopener">шкала ЕГЭ-2026 по физике</a> · <a href="https://shkoloved.ru/ege/informatika/perevod-ballov/" target="_blank" rel="noopener">шкала ЕГЭ-2026 по информатике</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Екатерина Кубракова · репетитор по физике и информатике · <a href="../">главная</a> · <a href="https://kubrakovaes.github.io/ege18-fizika/">тренажёр задания 18</a> · <a href="https://t.me/megafizika1" target="_blank" rel="noopener">канал «МегаФИЗИКА»</a></div>
+</footer>
+
+<button class="float" id="floatBar" type="button" aria-label="Перейти к результату"><span id="floatTxt">Прогноз: <b>58</b></span><span class="go">К результату ↓</span></button>
+
+<script src="app.js"></script>
+</body>
+</html>
