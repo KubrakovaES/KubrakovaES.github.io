@@ -82,3 +82,4 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:24px 0 40px}
 details summary{cursor:pointer;font-weight:600;margin:8px 0}
 #gruppy h3{margin-top:18px}
 #gruppy h3~.tbl-wrap table{table-layout:fixed}
+#gruppy h3~.tbl-wrap table{width:100%}#gruppy h3~.tbl-wrap th:first-child{width:45%}#gruppy h3~.tbl-wrap th:nth-child(2){width:25%}
