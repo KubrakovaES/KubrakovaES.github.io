@@ -78,3 +78,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:24px 0 40px}
 .faq-item h3{margin:0 0 6px}.faq-item p{margin:0}
 .stats{grid-template-columns:repeat(5,1fr)}@media(max-width:900px){.stats{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
 .author-line{margin:10px 0 0;font-size:14px;opacity:.9}.author-line a{color:inherit;font-weight:700}
+
+details summary{cursor:pointer;font-weight:600;margin:8px 0}
+#gruppy h3{margin-top:18px}
+#gruppy h3~.tbl-wrap table{table-layout:fixed}
