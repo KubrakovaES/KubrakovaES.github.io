@@ -83,3 +83,4 @@ details summary{cursor:pointer;font-weight:600;margin:8px 0}
 #gruppy h3{margin-top:18px}
 #gruppy h3~.tbl-wrap table{table-layout:fixed}
 #gruppy h3~.tbl-wrap table{width:100%}#gruppy h3~.tbl-wrap th:first-child{width:45%}#gruppy h3~.tbl-wrap th:nth-child(2){width:25%}
+.soc.me{background:linear-gradient(120deg,#0e6f8f,#22a6c9)}

@@ -19,4 +19,4 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
-Sitemap: https://kubrakovaes.github.io/sitemap.xml
+Sitemap: https://fizika-kubrakova.ru/sitemap.xml
