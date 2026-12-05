@@ -13,7 +13,7 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
     var d=document.createElement("div");
     d.setAttribute("role","note");
     d.style.cssText="position:fixed;left:16px;bottom:16px;z-index:50;max-width:340px;background:#fff;color:#0f2a33;border:1px solid #d3e4e8;border-radius:14px;box-shadow:0 8px 24px rgba(15,42,51,.12);padding:12px 14px;font:13px/1.45 Manrope,system-ui,sans-serif;display:flex;gap:12px;align-items:center";
-    d.innerHTML='<span>Сайт использует cookie и Яндекс Метрику, чтобы собирать обезличенную статистику посещений.</span><button type="button" style="flex:none;font:inherit;font-weight:700;border:0;border-radius:10px;padding:8px 12px;background:#0fa3a3;color:#fff;cursor:pointer">Понятно</button>';
+    d.innerHTML='<span>Сайт использует cookie и Яндекс Метрику, чтобы собирать обезличенную статистику посещений. <a href="/privacy/" style="color:inherit">Подробнее</a></span><button type="button" style="flex:none;font:inherit;font-weight:700;border:0;border-radius:10px;padding:8px 12px;background:#0fa3a3;color:#fff;cursor:pointer">Понятно</button>';
     d.querySelector("button").onclick=function(){try{localStorage.setItem(K,"1")}catch(e){}d.remove()};
     document.body.appendChild(d);
   }

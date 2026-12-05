@@ -84,3 +84,31 @@ details summary{cursor:pointer;font-weight:600;margin:8px 0}
 #gruppy h3~.tbl-wrap table{table-layout:fixed}
 #gruppy h3~.tbl-wrap table{width:100%}#gruppy h3~.tbl-wrap th:first-child{width:45%}#gruppy h3~.tbl-wrap th:nth-child(2){width:25%}
 .soc.me{background:linear-gradient(120deg,#0e6f8f,#22a6c9)}
+/* results by year */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0 18px}
+.kpis div{background:linear-gradient(135deg,#e3f4f6,#e6eefb);border-radius:14px;padding:14px 16px}
+.kpis b{display:block;font-size:30px;line-height:1.1;color:var(--blue-d)}
+.kpis span{font-size:14px;color:var(--muted)}
+#itogi h3{margin:18px 0 6px;font-size:18px}
+.facts.res th{width:84px;background:transparent;vertical-align:middle;white-space:nowrap}
+.facts.res td{display:flex;flex-wrap:wrap;gap:6px}
+.sc{display:inline-flex;align-items:baseline;gap:4px;padding:4px 10px;border-radius:999px;font-weight:800;font-size:15px;background:#eef3f5;color:var(--ink)}
+.sc small{font-weight:600;font-size:12px;opacity:.75}
+.sc.s5{background:#d9f1ef;color:#0b6b6f}
+.sc.s4{background:#e1ebfb;color:var(--blue-d)}
+.sc.s3{background:#eef1f3;color:#4d6670}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.note{font-size:14px;color:var(--muted);margin:6px 0 0}
+.res-cap{margin-top:8px;padding:6px 10px;border-radius:10px;background:#d9f1ef;color:#0b6b6f;font-weight:700;font-size:14px;font-style:normal}
+.review:nth-child(even) .res-cap{background:#fff;color:var(--blue-d)}
+.shots figure{break-inside:avoid;margin:0 0 16px}
+.shots figure a{margin:0}
+.shots figcaption{padding:8px 4px 0;font-size:14px;color:var(--muted)}
+.shots figcaption b{color:var(--teal-d)}
+.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.docs a{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fbfeff;color:var(--muted);text-decoration:none;font-size:14px;box-shadow:0 4px 14px rgba(15,42,51,.06)}
+.docs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.docs span{display:block;padding:10px 14px 14px}
+.docs b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+footer .ip{font-size:13px}
+@media(max-width:560px){.kpis{grid-template-columns:1fr 1fr}.kpis b{font-size:24px}.kpis span{font-size:13px}.facts.res th{width:52px;padding:8px 6px}.facts.res td{padding:8px 4px;gap:5px}.sc{font-size:14px;padding:3px 8px}}
