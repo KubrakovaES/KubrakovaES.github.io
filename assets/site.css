@@ -107,8 +107,10 @@ details summary{cursor:pointer;font-weight:600;margin:8px 0}
 .shots figcaption b{color:var(--teal-d)}
 .docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
 .docs a{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fbfeff;color:var(--muted);text-decoration:none;font-size:14px;box-shadow:0 4px 14px rgba(15,42,51,.06)}
-.docs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.docs img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#f1f6f7;display:block}
 .docs span{display:block;padding:10px 14px 14px}
 .docs b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
 footer .ip{font-size:13px}
 @media(max-width:560px){.kpis{grid-template-columns:1fr 1fr}.kpis b{font-size:24px}.kpis span{font-size:13px}.facts.res th{width:52px;padding:8px 6px}.facts.res td{padding:8px 4px;gap:5px}.sc{font-size:14px;padding:3px 8px}}
+.docs .award{display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,#e3f4f6,#e6eefb)}
+.docs .award-ic{font-size:44px;text-align:center;padding:26px 0 0}
