@@ -51,3 +51,15 @@ tm.oninput=()=>{run=false;play.textContent='▶ Пуск';t=tm.value/1000*m.end;
 document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{ang.value=b.dataset.a;spd.value=b.dataset.v;setup();start()});
 setup();
 })();
+
+// Видео VK загружается только по нажатию — так страница открывается быстрее
+(function(){
+  var b=document.querySelector('.video-play'); if(!b) return;
+  b.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src=b.dataset.src; f.title='Видеоразбор задачи'; f.allowFullscreen=true;
+    f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock';
+    b.replaceWith(f);
+    window.ymGoal&&ymGoal('video_play');
+  });
+})();
