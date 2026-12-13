@@ -22,7 +22,7 @@ main{padding:28px 0 50px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.tags span{background:#e6f3f5;color:var(--teal-d);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
 .video{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#0f2a33}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .answer{background:var(--ok-bg);border-left:5px solid var(--ok);border-radius:12px;padding:12px 16px;font-weight:600}
-.sim{display:grid;grid-template-columns:1fr 280px;gap:18px}@media(max-width:820px){.sim{grid-template-columns:1fr}}
+.sim{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:18px}@media(max-width:820px){.sim{grid-template-columns:minmax(0,1fr)}}
 canvas{width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:#f7fbfc;display:block}
 .ctrl label{display:block;font-weight:700;margin:10px 0 2px}.ctrl input[type=range]{width:100%;accent-color:var(--teal)}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
@@ -136,3 +136,6 @@ nav.crumbs [aria-current]{opacity:.9}
 .video-play:hover .video-ic,.video-play:focus-visible .video-ic{transform:scale(1.08)}
 .video-ic{width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.18);position:relative;transition:.15s}
 .video-ic::after{content:"";position:absolute;left:29px;top:22px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff}
+
+/* A neutral background is visible while lazy thumbnails load, without a second request. */
+img[loading="lazy"]{background:#e8f1f3}

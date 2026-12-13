@@ -63,7 +63,8 @@ jobs:
               files = [f for f in git("ls-files") if f]
 
           def to_url(f):
-              if not f.endswith(".html") or f.split("/")[-1] == "404.html" or f.startswith("."):
+              # GitHub Pages/Jekyll does not publish private source directories.
+              if not f.endswith(".html") or f.split("/")[-1] == "404.html" or any(part.startswith((".", "_")) for part in f.split("/")):
                   return None
               path = f[:-len("index.html")] if f.endswith("index.html") else f
               return f"https://{host}{prefix}{path}"

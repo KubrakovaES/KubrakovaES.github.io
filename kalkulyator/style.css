@@ -141,3 +141,15 @@ nav.crumbs a{display:inline-block;padding:4px 0;min-height:24px}
 p.empty button{min-height:28px;padding:4px 8px}
 footer a,.wrap > a{display:inline-block;padding:3px 0;min-height:24px}
 input[type=range]{min-height:24px}
+
+/* Keep the existing 16–18px numeric fields and provide larger touch targets. */
+.sumrow input[type=range]{min-width:0}
+.sumrow input[type=number],.custom input{flex-shrink:0}
+@media (max-width:520px), (pointer:coarse){
+  .sumrow input[type=range],.sumrow input[type=number],.custom input,
+  .tab,.seg-btn,.pt,.chip,.btn.sm{min-height:44px}
+}
+@media(max-width:520px){
+  .sumrow{gap:8px}
+  .task-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+}
